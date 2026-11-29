@@ -1,18 +1,89 @@
 document.addEventListener("DOMContentLoaded", () => {
-  // 1. LÓGICA DEL HERO BACKGROUND SLIDER (Rotación de fotos de fondo)
-  const slides = document.querySelectorAll(".hero-bg-slider .slide");
+  // 1. LÓGICA DEL BENTO HERO SLIDER (Estilo Fatboy Slim)
+  const bentoSlides = document.querySelectorAll(".bento-slide");
+  const dots = document.querySelectorAll(".bento-dot");
+  const prevBtn = document.getElementById("sliderPrev");
+  const nextBtn = document.getElementById("sliderNext");
+  const sliderContainer = document.getElementById("bentoSlider");
 
-  if (slides.length > 0) {
-    let currentSlide = 0;
-    const slideInterval = 5000; // Cambia cada 5 segundos
+  if (bentoSlides.length > 0) {
+    let current = 0;
+    let timer = null;
+    const intervalTime = 6000;
 
-    const nextSlide = () => {
-      slides[currentSlide].classList.remove("active");
-      currentSlide = (currentSlide + 1) % slides.length;
-      slides[currentSlide].classList.add("active");
+    const showSlide = (index) => {
+      bentoSlides.forEach((s, i) => {
+        s.classList.toggle("active", i === index);
+      });
+      dots.forEach((d, i) => {
+        d.classList.toggle("active", i === index);
+      });
+      current = index;
     };
 
-    setInterval(nextSlide, slideInterval);
+    const next = () => {
+      const target = (current + 1) % bentoSlides.length;
+      showSlide(target);
+    };
+
+    const prev = () => {
+      const target = (current - 1 + bentoSlides.length) % bentoSlides.length;
+      showSlide(target);
+    };
+
+    const startAutoPlay = () => {
+      stopAutoPlay();
+      timer = setInterval(next, intervalTime);
+    };
+
+    const stopAutoPlay = () => {
+      if (timer) clearInterval(timer);
+    };
+
+    if (nextBtn) {
+      nextBtn.addEventListener("click", () => {
+        next();
+        startAutoPlay();
+      });
+    }
+
+    if (prevBtn) {
+      prevBtn.addEventListener("click", () => {
+        prev();
+        startAutoPlay();
+      });
+    }
+
+    dots.forEach((dot) => {
+      dot.addEventListener("click", () => {
+        const idx = parseInt(dot.getAttribute("data-index"), 10);
+        showSlide(idx);
+        startAutoPlay();
+      });
+    });
+
+    if (sliderContainer) {
+      sliderContainer.addEventListener("mouseenter", stopAutoPlay);
+      sliderContainer.addEventListener("mouseleave", startAutoPlay);
+
+      // Soporte gestual táctil (swipe en móviles)
+      let touchStartX = 0;
+      sliderContainer.addEventListener("touchstart", (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+      }, { passive: true });
+
+      sliderContainer.addEventListener("touchend", (e) => {
+        const touchEndX = e.changedTouches[0].screenX;
+        const diff = touchStartX - touchEndX;
+        if (Math.abs(diff) > 40) {
+          if (diff > 0) next();
+          else prev();
+          startAutoPlay();
+        }
+      }, { passive: true });
+    }
+
+    startAutoPlay();
   }
 
   // 2. LÓGICA DE MEDIA & ARCHIVE (Grilla compacta y Lightbox)

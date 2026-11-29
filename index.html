@@ -28,13 +28,15 @@
         <li><a href="index.html" class="activo">Inicio</a></li>
         <li><a href="discografia.html">Discografía</a></li>
         <li><a href="media.html">Media</a></li>
-        <li><a href="https://www.beatport.com/es/artist/kruppa/2484012">Beatport</a></li>
+        <li><a href="https://www.beatport.com/es/artist/kruppa/2484012" target="_blank" rel="noopener noreferrer">Beatport</a></li>
         <li><a href="contacto.html">Contacto</a></li>
       </ul>
 
       <div class="social-links">
         <a href="https://www.instagram.com/kruppa.edm" target="_blank" aria-label="Instagram"><i
             class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@kruppa.em" target="_blank" aria-label="TikTok"><i
+            class="fa-brands fa-tiktok"></i></a>
         <a href="https://open.spotify.com/intl-es/artist/4cypzofTqNhU4G3BC5UJug" target="_blank" aria-label="Spotify"><i
             class="fa-brands fa-spotify"></i></a>
         <a href="https://www.youtube.com/@kruppa7" target="_blank" aria-label="YouTube"><i
@@ -47,138 +49,152 @@
     </nav>
   </header>
 
-  <main>
-    <!-- 1. HERO CON CAROUSEL DE FONDO Y NOVEDADES ENCIMA -->
-    <section class="hero">
-      <!-- Fondo Animado / Slider -->
-      <div class="hero-bg-slider">
-        <div class="slide active" style="background-image: url('Imagenes/hero/foto1.jpg');"></div>
-        <div class="slide" style="background-image: url('Imagenes/hero/foto3.JPG');"></div>
-        <div class="slide" style="background-image: url('Imagenes/hero/foto4.jpg');"></div>
-        <div class="slide" style="background-image: url('Imagenes/hero/foto5.jpg');"></div>
-        <div class="slide" style="background-image: url('Imagenes/hero/foto6.jpg');"></div>
-        <div class="slide" style="background-image: url('Imagenes/hero/foto7.jpg');"></div>
-        <div class="slide" style="background-image: url('Imagenes/hero/foto8.jpg');"></div>
-        <div class="slide" style="background-image: url('Imagenes/hero/foto2.jpg');"></div>
-      </div>
+  <main class="main-bento-home">
+    <div class="bento-container">
 
-      <div class="hero-overlay"></div>
+      <!-- COLUMNA IZQUIERDA: HERO SLIDER DESTACADO -->
+      <section class="bento-hero-slider" id="bentoSlider" aria-label="Destacados Kruppa">
+        <div class="bento-slides-wrapper">
 
-      <!-- Contenido encimado sobre el carrusel: ÚLTIMAS NOVEDADES -->
-      <div class="hero-content-wrapper">
-        <div class="contenedor-novedades">
-          <div class="encabezado-seccion">
-            <span class="subtitulo-neon"><i class="fa-solid fa-bullhorn"></i> LATEST NEWS</span>
-            <h2>ÚLTIMAS NOVEDADES</h2>
-          </div>
+          <!-- Slide 1 -->
+          <article class="bento-slide active" style="background-image: url('Imagenes/analisis-kruppa.jpg');">
+            <div class="bento-slide-overlay"></div>
+            <div class="bento-slide-content">
+              <h2 class="bento-slide-title">Análisis: "Kruppa Revisited"</h2>
+              <p class="bento-slide-desc">Hemos subido un video analizando la canción, contando un poco su historia y mostrando la producción y la mezcla de la misma. ¡Esperemos sea de su agrado!</p>
+              <div class="bento-slide-actions">
+                <a href="https://www.youtube.com/watch?v=ynu3Os4lkgc&t=138s"
+                  target="_blank" class="bento-btn btn-primary">
+                  <i class="fa-brands fa-youtube"></i> VER EN YOUTUBE
+                </a>
+                <a href="media.html" class="bento-btn btn-outline">
+                  VER MEDIA
+                </a>
+              </div>
+            </div>
+          </article>
 
-          <div class="grid-novedades">
-            <!-- Noticia 1 -->
-            <article class="news-card">
-              <div class="news-image" style="background-image: url('Imagenes/crasstoncover.jpg');">
-                <span class="news-date">09 OCT 2026</span>
+          <!-- Slide 2 -->
+          <article class="bento-slide" style="background-image: url('Imagenes/krupparevisited-cover.jpg');">
+            <div class="bento-slide-overlay"></div>
+            <div class="bento-slide-content">
+              <h2 class="bento-slide-title">SIMPLE: "KRUPPA REVISITED"</h2>
+              <p class="bento-slide-desc">Hemos lanzado la canción que le da nombre al proyecto, perteneciente a un viejo dúo de la música electrónica mendocina. Lo remezclamos y le añadimos algún que otro efecto.</p>
+              <div class="bento-slide-actions">
+                <a href="https://open.spotify.com/intl-es/track/3dyERQCRdWVmtgWtRYeBKr?si=f65b15a616d546b3"
+                  target="_blank" class="bento-btn btn-primary">
+                  <i class="fa-brands fa-spotify"></i> ESCUCHAR AQUÍ
+                </a>
+                <a href="discografia.html" class="bento-btn btn-outline">
+                  DISCOGRAFÍA
+                </a>
               </div>
-              <div class="news-content">
-                <span class="news-category">LANZAMIENTO</span>
-                <h3>Nuevo simple: "Crasston"</h3>
-                <p>¡Ya está disponible el simple "Crasston" en todas las plataformas digitales!</p>
-                <a href="https://open.spotify.com/intl-es/album/4LfEmFcc5nfPtZml9qFHkS?si=msOg_32tThebTkvraSScBg"
-                  class="news-link">ESCUCHAR AQUÍ<i class="fa-solid fa-arrow-right"></i></a>
-              </div>
-            </article>
+            </div>
+          </article>
 
-            <!-- Noticia 2 -->
-            <article class="news-card">
-              <div class="news-image" style="background-image: url('Imagenes/noticias/flyerbirra.jpg');">
-                <span class="news-date">25 AGO 2026</span>
+          <!-- Slide 3 -->
+          <article class="bento-slide" style="background-image: url('Imagenes/channy-cover.jpg');">
+            <div class="bento-slide-overlay"></div>
+            <div class="bento-slide-content">
+              <h2 class="bento-slide-title">SIMPLE: "CHANNY DANCE"</h2>
+              <p class="bento-slide-desc">Canción dura, hard techno en 7/4, apto para lxs más osadxs de la pista.</p>
+              <div class="bento-slide-actions">
+                <a href="https://open.spotify.com/intl-es/track/6GpfM36UFaxRf5LndaEcqy?si=71d10724c4ea4b68"
+                  target="_blank" class="bento-btn btn-primary">
+                  <i class="fa-brands fa-spotify"></i> ESCUCHAR EN SPOTIFY
+                </a>
+                <a href="https://kruppa.bandcamp.com/" target="_blank" class="bento-btn btn-outline">
+                  <i class="fa-brands fa-bandcamp"></i> DESCARGAR WAV
+                </a>
               </div>
-              <div class="news-content">
-                <span class="news-category">LIVE SET</span>
-                <h3>Show en vivo en Birra House</h3>
-                <p>El jueves 27 de agosto habrá Live Set en Birra House, Mendoza, a partir de las 22hs. ¡Te esperamos!
-                </p>
-                <a href="https://www.google.com/maps/dir//Birra+House,+Ar%C3%ADstides+Villanueva+127,+M5500+Mendoza/@-32.8716902,-68.8466428,15z/data=!4m8!4m7!1m0!1m5!1m1!1s0x967e0905c27494db:0x610bc94ea7edee4d!2m2!1d-68.8517657!2d-32.892664?entry=ttu&g_ep=EgoyMDI2MDkwOS4wIKXMDSoASAFQAw%3D%3D"
-                  target="_blank" class="news-link">DIRECCIÓN DEL LUGAR AQUÍ<i class="fa-solid fa-arrow-right"></i></a>
-              </div>
-            </article>
+            </div>
+          </article>
 
-            <!-- Noticia 3 -->
-            <article class="news-card">
-              <div class="news-image" style="background-image: url('Imagenes/melancholiccover.jpg');">
-                <span class="news-date">04 AGO 2026</span>
+          <!-- Slide -->
+          <article class="bento-slide" style="background-image: url('Imagenes/operastone-cover.jpg');">
+            <div class="bento-slide-overlay"></div>
+            <div class="bento-slide-content">
+              <h2 class="bento-slide-title">SIMPLE: "OPERASTONE"</h2>
+              <p class="bento-slide-desc">Otro simple que no podemos catalogar en un estilo, pero sí podemos garantizar movimiento y escucha.</p>
+              <div class="bento-slide-actions">
+                <a href="https://open.spotify.com/intl-es/track/1z6NM5aMtPDGJmiEhL5SCD?si=6f42d2374bdb4f8f"
+                  target="_blank" class="bento-btn btn-primary">
+                  <i class="fa-brands fa-spotify"></i> ESCUCHAR EN SPOTIFY
+                </a>
+                <a href="https://kruppa.bandcamp.com/" target="_blank" class="bento-btn btn-outline">
+                  <i class="fa-brands fa-bandcamp"></i> DESCARGAR WAV
+                </a>
               </div>
-              <div class="news-content">
-                <span class="news-category">LANZAMIENTO</span>
-                <h3>Nuevo simple: "Melancholic Girl"</h3>
-                <p>Tenemos el agrado de informar el lanzamiento del último simple de Kruppa titulado "Melancholic Girl".
-                </p>
-                <a href="https://open.spotify.com/intl-es/track/34Y8BJ5AlpPgIjSGjRU7gf?si=50a95a090c8b4a03"
-                  target="_blank" class="news-link">ESCUCHAR AQUÍ<i class="fa-solid fa-arrow-right"></i></a>
-              </div>
-            </article>
-          </div>
+            </div>
+          </article>
+
         </div>
-      </div>
-    </section>
 
-    <!-- 2. SECCIÓN ACCESOS DIRECTOS -->
-    <section class="seccion-accesos">
-      <div class="contenedor-accesos">
-        <div class="grid-accesos">
-          <!-- Tarjeta 1 -->
-          <article class="feature-card">
-            <div class="card-image" style="background-image: url('Imagenes/hero/foto1.jpg');">
-              <span class="card-badge"><i class="fa-solid fa-compact-disc"></i>TRACKS</span>
-            </div>
-            <div class="card-body">
-              <h3>DJ STORE & EXTENDED MIXES</h3>
-              <p>Descargá producciones originales en máxima calidad WAV/AIFF para tus sets.</p>
-              <a href="https://kruppa.bandcamp.com/" target="_blank" class="card-btn primary">
-                <i class="fa-brands fa-bandcamp"></i> COMPRAR EN BANDCAMP
-              </a>
-            </div>
-          </article>
+        <!-- Flechas de navegación del Slider -->
+        <button class="bento-slider-arrow prev" id="sliderPrev" aria-label="Anterior"><i
+            class="fa-solid fa-chevron-left"></i></button>
+        <button class="bento-slider-arrow next" id="sliderNext" aria-label="Siguiente"><i
+            class="fa-solid fa-chevron-right"></i></button>
 
-          <!-- Tarjeta 2 -->
-          <article class="feature-card">
-            <div class="card-image" style="background-image: url('Imagenes/hero/foto2.jpg');">
-              <span class="card-badge"><i class="fa-solid fa-music"></i> CATÁLOGO</span>
-            </div>
-            <div class="card-body">
-              <h3>DISCOGRAFÍA & REPRODUCCIÓN</h3>
-              <p>Explorá todos los lanzamientos.</p>
-              <a href="discografia.html" class="card-btn secondary">VER</a>
-            </div>
-          </article>
-
-          <!-- Tarjeta 3 -->
-          <article class="feature-card">
-            <div class="card-image" style="background-image: url('Imagenes/indexgaleria.jpg');">
-              <span class="card-badge"><i class="fa-solid fa-camera"></i> GALERÍA</span>
-            </div>
-            <div class="card-body">
-              <h3>MEDIA</h3>
-              <p>Imágenes de presentaciones en vivo, sets y sesiones de estudio; flyers de
-                conciertos, videos y mucho más.</p>
-              <a href="media.html" class="card-btn secondary">VER GALERÍA</a>
-            </div>
-          </article>
-
-          <!-- Tarjeta 4 -->
-          <article class="feature-card">
-            <div class="card-image" style="background-image: url('Imagenes/imagencontacto.jpg');">
-              <span class="card-badge"><i class="fa-solid fa-envelope"></i> BOOKING</span>
-            </div>
-            <div class="card-body">
-              <h3>CONTACTO</h3>
-              <p>Información de booking, press kit y contacto directo para eventos, featurings, mezclas especiales y lo
-                que usted requiera.</p>
-              <a href="contacto.html" class="card-btn secondary">CONTACTAR</a>
-            </div>
-          </article>
+        <!-- Paginador con barras indicadoras -->
+        <div class="bento-slider-dots" id="sliderDots">
+          <span class="bento-dot active" data-index="0"></span>
+          <span class="bento-dot" data-index="1"></span>
+          <span class="bento-dot" data-index="2"></span>
+          <span class="bento-dot" data-index="3"></span>
         </div>
-      </div>
-    </section>
+      </section>
+
+      <!-- COLUMNA DERECHA: MOSAICO 2x2 (4 MÓDULOS INTERACTIVOS) -->
+      <aside class="bento-grid-modules" aria-label="Accesos Directos">
+
+        <!-- Módulo 1 -->
+        <a href="discografia.html" class="bento-tile tile-music">
+          <div class="bento-tile-bg" style="background-image: url('Imagenes/hero/foto2.jpg');"></div>
+          <div class="bento-tile-overlay"></div>
+          <div class="bento-tile-content">
+            <h3 class="bento-tile-title">DISCOGRAFÍA</h3>
+            <p class="bento-tile-desc">Tracks oficiales & reproducción</p>
+            <span class="bento-tile-link">EXPLORAR <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <!-- Módulo 2 -->
+        <a href="media.html" class="bento-tile tile-shows">
+          <div class="bento-tile-bg" style="background-image: url('Imagenes/galeria/foto1.jpg');"></div>
+          <div class="bento-tile-overlay"></div>
+          <div class="bento-tile-content">
+            <h3 class="bento-tile-title">MEDIA</h3>
+            <p class="bento-tile-desc">Fotos, flyers, videos y más.</p>
+            <span class="bento-tile-link">EXPLORAR <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <!-- Módulo 3 -->
+        <a href="https://kruppa.bandcamp.com/" target="_blank" class="bento-tile tile-store">
+          <div class="bento-tile-bg" style="background-image: url('Imagenes/hero/foto3.JPG');"></div>
+          <div class="bento-tile-overlay"></div>
+          <div class="bento-tile-content">
+            <h3 class="bento-tile-title">DJ STORE</h3>
+            <p class="bento-tile-desc">Extended mixes en calidad WAV / MP3</p>
+            <span class="bento-tile-link">COMPRAR <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <!-- Módulo 4 -->
+        <a href="contacto.html" class="bento-tile tile-booking">
+          <div class="bento-tile-bg" style="background-image: url('Imagenes/imagencontacto.jpg');"></div>
+          <div class="bento-tile-overlay"></div>
+          <div class="bento-tile-content">
+            <h3 class="bento-tile-title">BOOKING & PRENSA</h3>
+            <p class="bento-tile-desc">Consulte sobre producción, mezcla, Live Shows o lo que usted necesite.</p>
+            <span class="bento-tile-link">CONTACTAR <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+      </aside>
+
+    </div>
   </main>
 
   <!-- Footer -->
@@ -187,6 +203,8 @@
       <div class="footer-social">
         <a href="https://www.instagram.com/kruppa.edm" target="_blank" aria-label="Instagram"><i
             class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@kruppa.em" target="_blank" aria-label="TikTok"><i
+            class="fa-brands fa-tiktok"></i></a>
         <a href="https://open.spotify.com/intl-es/artist/4cypzofTqNhU4G3BC5UJug" target="_blank" aria-label="Spotify"><i
             class="fa-brands fa-spotify"></i></a>
         <a href="https://www.youtube.com/@kruppa7" target="_blank" aria-label="YouTube"><i
